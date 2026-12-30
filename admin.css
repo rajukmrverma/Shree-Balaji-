@@ -1,0 +1,24 @@
+.narrow{max-width:420px;margin:30px auto}
+.between{justify-content:space-between;align-items:center}.between h2{margin:0;font-size:1.3rem}
+#tabs{flex-wrap:nowrap;overflow-x:auto;justify-content:flex-start;padding-bottom:6px}
+#tabs button{white-space:nowrap}
+.item{display:flex;gap:12px;align-items:flex-start;padding:12px;margin-bottom:10px;flex-wrap:wrap}
+.item>.info{flex:1;min-width:180px;overflow-wrap:anywhere}
+.item img,.item video{width:64px;height:64px;object-fit:cover;border-radius:12px}
+.item .row{width:100%;margin:0}
+.item .btn{padding:7px 14px;font-size:.82rem}
+.unread{border-color:var(--gold)}
+.preview{max-height:110px;border-radius:12px;margin:4px 0}
+body{padding-bottom:20px}
+
+/* Obsidian login */
+#loginBox{background:linear-gradient(160deg,#17121f,#0a090d);border:1px solid #e9c46a66;border-radius:26px;color:#f6efdc;box-shadow:0 0 40px #e9c46a22;text-align:center;animation:rise .6s ease-out}
+#loginBox .crest{width:84px;height:84px;border-radius:50%;border:2px solid #e9c46a;box-shadow:0 0 24px #8b5cf688;object-fit:cover}
+#loginBox h2{font-family:Cinzel,Georgia,serif;color:#f3d98b;letter-spacing:.06em}
+#loginBox label{text-align:left;color:#cfc6b4}
+#loginBox input{background:#ffffff0d;border:1px solid #e9c46a44;color:#fff;border-radius:14px}
+#loginBox .gold{background:linear-gradient(90deg,#e9c46a,#f6e3a6);color:#1a1405;min-height:52px}
+#loginBox button:disabled{opacity:.6;cursor:wait}
+.eye{margin:0 0 10px}
+@keyframes rise{from{opacity:0;transform:translateY(24px) scale(.97)}}
+@media(prefers-reduced-motion:reduce){#loginBox{animation:none}}

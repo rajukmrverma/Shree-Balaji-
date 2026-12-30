@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Admin | SHREE BALA JI CHARITY</title>
+<link rel="icon" href="assets/favicon.png">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+<link rel="stylesheet" href="style.css"><link rel="stylesheet" href="admin.css">
+</head>
+<body>
+<div class="blobs" aria-hidden="true"><i></i><i></i><i></i></div>
+<main class="wrap">
+ <p class="row"><a class="btn" href="index.html">← Website</a></p>
+ <div id="loginBox" class="glass card narrow">
+  <img class="crest logo" src="assets/logo.png" alt="">
+  <h2>SHREE BALA JI CHARITY</h2><p>Obsidian Security admin login</p>
+  <form id="loginForm"><label>Email<input name="email" type="email" autocomplete="username" required></label>
+   <label>Password<input name="password" type="password" autocomplete="current-password" required></label>
+   <button type="button" class="btn eye" aria-pressed="false">Password dikhayein</button>
+   <button class="btn gold wide">Login</button></form>
+  <p class="center"><button id="forgot" class="btn">Password bhool gaye?</button></p>
+  <form id="newPass" hidden><label>Naya password (min 10)<input name="password" type="password" minlength="10" autocomplete="new-password" required></label><button class="btn gold wide">Save password</button></form>
+  <p id="loginMsg" class="small center" role="status"></p>
+ </div>
+ <div id="app" hidden>
+  <div class="row between"><h2 id="who">Dashboard</h2><button id="logout" class="btn">Logout</button></div>
+  <nav id="tabs" class="chips" aria-label="Admin sections"></nav>
+  <div id="view" aria-live="polite"></div>
+ </div>
+</main>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<script src="config.js"></script>
+<script src="common.js"></script>
+<script src="admin.js"></script>
+</body></html>

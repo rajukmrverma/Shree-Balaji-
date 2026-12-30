@@ -1,0 +1,4 @@
+User-agent: *
+Disallow: /admin.html
+Allow: /
+Sitemap: https://YOUR-SITE.netlify.app/sitemap.xml
