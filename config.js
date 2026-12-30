@@ -1,7 +1,7 @@
 // ====== SIRF YE 2 VALUE BADALNI HAI ======
 // Supabase > Project Settings > API (ya "Connect" button)
 window.BC_CONFIG = {
-  SUPABASE_URL: 'https://mxbknjcgiukppwlziyrb.supabase.co/rest/v1/',
+  SUPABASE_URL: 'https://mxbknjcgiukppwlziyrb.supabase.co',
   SUPABASE_KEY: 'sb_publishable_UrHByH-SezBhB-4329uLCw_ud_nwUzv'   // service_role / secret key KABHI NAHI
 };
 // Database connect hone se pehle yeh details dikhti hain. Baad me admin panel wali chalti hain.
